@@ -29,8 +29,8 @@
 <rect x="292.11" y="98" width="7.49" height="1.5" fill="#D1D9E0"/>
 <rect x="304.18" y="98" width="7.49" height="1.5" fill="#D1D9E0"/>
 <rect x="316.26" y="98" width="7.49" height="1.5" fill="#D1D9E0"/>
+<rect x="316.26" y="90" width="7.49" height="6" rx="1" fill="#1A7F37" fill-opacity="0.40"/>
 <rect x="328.33" y="98" width="7.49" height="1.5" fill="#D1D9E0"/>
-<rect x="328.33" y="90" width="7.49" height="6" rx="1" fill="#1A7F37" fill-opacity="0.40"/>
 <rect x="340.41" y="98" width="7.49" height="1.5" fill="#D1D9E0"/>
 <rect x="352.48" y="98" width="7.49" height="1.5" fill="#D1D9E0"/>
 <rect x="364.56" y="98" width="7.49" height="1.5" fill="#D1D9E0"/>
@@ -54,9 +54,9 @@
 <rect x="581.92" y="98" width="7.49" height="1.5" fill="#D1D9E0"/>
 <rect x="593.99" y="98" width="7.49" height="1.5" fill="#D1D9E0"/>
 <rect x="606.07" y="98" width="7.49" height="1.5" fill="#D1D9E0"/>
+<rect x="606.07" y="90" width="7.49" height="6" rx="1" fill="#1A7F37" fill-opacity="0.40"/>
 <rect x="618.14" y="98" width="7.49" height="1.5" fill="#D1D9E0"/>
-<rect x="618.14" y="90" width="7.49" height="6" rx="1" fill="#1A7F37" fill-opacity="0.40"/>
+<rect x="618.14" y="8" width="7.49" height="88" rx="1" fill="#1A7F37" fill-opacity="1.00"/>
 <rect x="630.22" y="98" width="7.49" height="1.5" fill="#D1D9E0"/>
-<rect x="630.22" y="8" width="7.49" height="88" rx="1" fill="#1A7F37" fill-opacity="1.00"/>
 <text x="0" y="126" class="m" font-size="12" fill="#59636E">35 contribuciones en los últimos 12 meses · 31 commits · semana más activa: 33</text>
 </svg>

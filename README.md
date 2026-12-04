@@ -106,3 +106,7 @@
   <img src="assets/generated/connect-email-en-light.svg" alt="Send an email to Arnau Alemany" width="88">
 </picture>
 </a>
+
+<p>
+  <a href="https://www.linkedin.com/in/arnaualemany/">LinkedIn</a>
+</p>

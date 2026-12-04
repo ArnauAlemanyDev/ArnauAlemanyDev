@@ -202,8 +202,8 @@
     },
     {
       "id": "linkedin",
-      "enabled": false,
-      "href": "",
+      "enabled": true,
+      "href": "https://www.linkedin.com/in/arnaualemany/",
       "label": {
         "en": "LinkedIn",
         "es": "LinkedIn"

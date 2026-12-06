@@ -28,8 +28,8 @@
 <rect x="280.03" y="98" width="7.49" height="1.5" fill="#21262D"/>
 <rect x="292.11" y="98" width="7.49" height="1.5" fill="#21262D"/>
 <rect x="304.18" y="98" width="7.49" height="1.5" fill="#21262D"/>
+<rect x="304.18" y="90" width="7.49" height="6" rx="1" fill="#3FB950" fill-opacity="0.40"/>
 <rect x="316.26" y="98" width="7.49" height="1.5" fill="#21262D"/>
-<rect x="316.26" y="90" width="7.49" height="6" rx="1" fill="#3FB950" fill-opacity="0.40"/>
 <rect x="328.33" y="98" width="7.49" height="1.5" fill="#21262D"/>
 <rect x="340.41" y="98" width="7.49" height="1.5" fill="#21262D"/>
 <rect x="352.48" y="98" width="7.49" height="1.5" fill="#21262D"/>
@@ -53,11 +53,11 @@
 <rect x="569.84" y="98" width="7.49" height="1.5" fill="#21262D"/>
 <rect x="581.92" y="98" width="7.49" height="1.5" fill="#21262D"/>
 <rect x="593.99" y="98" width="7.49" height="1.5" fill="#21262D"/>
+<rect x="593.99" y="90" width="7.49" height="6" rx="1" fill="#3FB950" fill-opacity="0.40"/>
 <rect x="606.07" y="98" width="7.49" height="1.5" fill="#21262D"/>
-<rect x="606.07" y="90" width="7.49" height="6" rx="1" fill="#3FB950" fill-opacity="0.40"/>
+<rect x="606.07" y="8" width="7.49" height="88" rx="1" fill="#3FB950" fill-opacity="1.00"/>
 <rect x="618.14" y="98" width="7.49" height="1.5" fill="#21262D"/>
-<rect x="618.14" y="8" width="7.49" height="88" rx="1" fill="#3FB950" fill-opacity="1.00"/>
+<rect x="618.14" y="88" width="7.49" height="8" rx="1" fill="#3FB950" fill-opacity="0.44"/>
 <rect x="630.22" y="98" width="7.49" height="1.5" fill="#21262D"/>
-<rect x="630.22" y="88" width="7.49" height="8" rx="1" fill="#3FB950" fill-opacity="0.44"/>
 <text x="0" y="126" class="m" font-size="12" fill="#8B949E">38 contribuciones en los últimos 12 meses · 34 commits · semana más activa: 33</text>
 </svg>

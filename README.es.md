@@ -13,7 +13,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/generated/stats-es-dark-m.svg">
   <source media="(max-width: 600px)" srcset="assets/generated/stats-es-light-m.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/stats-es-dark.svg">
-  <img src="assets/generated/stats-es-light.svg" alt="Repositorios: 4. Estrellas: 0. Seguidores: 0. Contribuciones, último año: 42." width="100%">
+  <img src="assets/generated/stats-es-light.svg" alt="Repositorios: 4. Estrellas: 0. Seguidores: 0. Contribuciones, último año: 48." width="100%">
 </picture>
 
 <h3>
@@ -88,7 +88,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/generated/year-es-dark-m.svg">
   <source media="(max-width: 600px)" srcset="assets/generated/year-es-light-m.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/year-es-dark.svg">
-  <img src="assets/generated/year-es-light.svg" alt="42 contribuciones en los últimos 12 meses · 37 commits · semana más activa: 33. Gráfico de barras de contribuciones semanales en los últimos 12 meses." width="100%">
+  <img src="assets/generated/year-es-light.svg" alt="48 contribuciones en los últimos 12 meses · 43 commits · semana más activa: 33. Gráfico de barras de contribuciones semanales en los últimos 12 meses." width="100%">
 </picture>
 
 <h3>
